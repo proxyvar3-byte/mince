@@ -1,0 +1,19 @@
+:root { color-scheme: dark; --bg:#1c1f2a; --field:#282d3b; --text:#ebe8df; --grass:#5f8f45; --dirt:#6b4a32; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:15px/1.4 system-ui, sans-serif; }
+/* ბლოკის ზოლი: ბალახი და მიწა */
+body::before { content:""; display:block; height:18px; background:linear-gradient(var(--grass) 55%, var(--dirt) 55%); }
+main { display:flex; flex-direction:column; gap:16px; padding:24px; max-width:480px; margin:auto; }
+h1 { margin:0; font-size:28px; }
+label { display:flex; flex-direction:column; gap:6px; }
+.row { flex-direction:row; align-items:center; }
+input:not([type=checkbox]):not([type=range]), select { background:var(--field); color:inherit; border:2px solid transparent; padding:10px; font:inherit; }
+input, select { accent-color:var(--grass); }
+:focus-visible { outline:2px solid var(--text); outline-offset:2px; }
+#mods { border:2px dashed var(--dirt); padding:0 12px; }
+#modList { padding:0; max-height:140px; overflow:auto; }
+li { display:flex; justify-content:space-between; gap:8px; overflow-wrap:anywhere; margin-bottom:6px; }
+li button { background:var(--field); color:inherit; border:0; cursor:pointer; }
+#play { padding:14px; font-size:20px; font-weight:700; color:#fff; background:#487032; border:0; border-bottom:5px solid #2f4a20; cursor:pointer; }
+#play:disabled { opacity:.5; }
+#status { margin:0; min-height:1.4em; overflow-wrap:anywhere; }

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ka">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Launcher</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Launcher</h1>
+    <label>მომხმარებლის სახელი <input id="username" maxlength="16" placeholder="Steve"></label>
+    <label>ვერსია <select id="version"></select></label>
+    <label class="row"><input type="checkbox" id="fabric"> Fabric Loader</label>
+    <label>მეხსიერება: <output id="ramOut"></output>
+      <input type="range" id="ram" min="1024" max="8192" step="512" value="2048"></label>
+    <label>Java-ს გზა (არასავალდებულო) <input id="java" placeholder="java"></label>
+    <section id="mods" hidden>
+      <p>მოდები: ჩააგდე .jar ფაილები ფანჯარაში</p>
+      <ul id="modList"></ul>
+    </section>
+    <p id="status" role="status"></p>
+    <button id="play">Play</button>
+  </main>
+  <script src="main.js"></script>
+</body>
+</html>
